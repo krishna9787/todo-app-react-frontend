@@ -1,0 +1,7 @@
+
+export default function Logout() {
+
+    return (
+        <h1>You are logged out successfully</h1>
+    )
+}

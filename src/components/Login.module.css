@@ -1,0 +1,105 @@
+.loginMainContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;  
+}
+
+.loginContainer {
+    padding: 20px;
+    display: grid;
+    grid-template-rows: 20% 80%;
+    gap: 10px;
+    width: 40%;
+    box-shadow: 11px 10px 4px 5px #ccc;
+    border-radius: 10px;
+    background-color: #5D47FC;
+}
+
+.headerClass {
+    background-color: #8F007F;
+    color: #fff;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 5px;
+    align-items: center;
+}
+
+.buttonContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.formContainer {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.labelClass {
+    color: #fff;
+    font-size: 1.5rem;
+    display:block;
+    width: 100%;
+}
+
+.inputClass {
+    font-size: 1.5rem;
+    border-radius: 10px;
+    padding: 5px;
+    display: block;
+    width: 100%;
+    border: none;
+    background-color: #ccc;
+}
+
+.inputClass:hover {
+    border: 5px solid #8F007F;
+}
+
+.buttonClass{
+    font-size: 1.5rem;
+    border-radius: 10px;
+    width: 50%;
+    padding: 5px;
+    background-color: #8F007F;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    text-align: center;
+}
+
+.buttonClass:hover {
+    background-color: #90E0EF;
+    color: #000;
+    font-weight: 600;
+}
+
+.error {
+    display: inline;
+    color: red;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.passed {
+    color: rgb(175, 240, 175);
+    font-weight: 600;
+}
+
+.failed {
+    color: red;
+    font-weight: 600;
+}

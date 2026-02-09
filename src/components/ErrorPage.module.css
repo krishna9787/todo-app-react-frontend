@@ -1,0 +1,29 @@
+.buttonClass{
+    font-size: 1.5rem;
+    border-radius: 10px;
+    width: 25%;
+    padding: 5px;
+    background-color: #8F007F;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    text-align: center;
+}
+
+.buttonClass:hover {
+    background-color: #90E0EF;
+    color: #000;
+    font-weight: 600;
+}
+
+.errorContainer {
+    display: flex;
+    flex-direction: column;
+    min-height: 70vh;
+    flex-direction: center;
+    position: relative;
+    top: 5px;
+    width: 50%;
+    align-items: center;
+    margin: 0 auto;
+}

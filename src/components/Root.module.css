@@ -6,5 +6,5 @@
     min-height: 100vh;
     display: grid;
     grid-template-rows: 10% 70% 20%;
-    border: 2px solid #000;
+    vertical-align: middle;
 }

@@ -2,6 +2,7 @@ import styles from "./Login.module.css"
 import { Link, useNavigate } from "react-router-dom"
 import { useState } from "react"
 import { signUpUser } from "./apiServices/userApiServices";
+import getErrorMessage from '../config/errorMessages'
 
 export default function Signup() {
     const navigate = useNavigate();
@@ -42,7 +43,6 @@ export default function Signup() {
 
     async function onSubmit(event) {
         event.preventDefault()
-        console.log(formData.username+" "+formData.password)
         if (formData.confirmPassword !== formData.password) {
             setStatus({
                 'status': 'failed',
@@ -57,7 +57,7 @@ export default function Signup() {
             let result 
             try {
                 result = await signUpUser(formData.username, formData.password)
-                console.log(result)
+                console.log(result.status)
                 if (result.status === 200) {
                     setFormData(initialFormState)
                     setStatus({
@@ -68,16 +68,15 @@ export default function Signup() {
                     console.log("Inside else")
                     setStatus({
                         'status': 'failed',
-                        'message': result.data
+                        'message': getErrorMessage(result.status)
                 })
                 }
 
             } catch (error) {
-                console.log(error)
                 setFormData(initialFormState)
                 setStatus({
                     'status': 'failed',
-                    'message': error.message
+                    'message': error.response.data ? error.response.data : (error.message === "Network Error" ? "Something went wrong. Service is unavailable" : getErrorMessage(error.status))
                 })
             }
         }

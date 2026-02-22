@@ -39,15 +39,15 @@ export default function Login() {
             response = await getBasicAuth(token)
             if (response.status === 200) {
                 console.log("Inside success")
-                dispatch(login(formData.username, token))
                 setupToken(token)
-                navigate("/auth/welcome")
+                dispatch(login(formData.username, token))
+                navigate("/user/welcome")
             } else {
                 setError(response.message)
             } 
         } catch (error) {
-            console.log(error.status)
-            setError(getErrorMessage(error.status))
+            console.log(error.response.status)
+            setError(error.response.data ? error.response.data: (error.message === "Network Error" ? "Something went wrong. Service is unavailable" : getErrorMessage(error.response.status)))
         }
     }
 

@@ -1,4 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
+import { setupToken } from "../../apiServices/apiClient";
 
 const authInitialState = {
     isAuthenticated: false,

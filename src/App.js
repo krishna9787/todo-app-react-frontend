@@ -11,6 +11,8 @@ import Error from './components/Error';
 import Welcome from './components/Welcome';
 import Protected from './components/Protected';
 import Logout from './components/Logout';
+import { loader as listLoader } from './components/ListTodos';
+import {updateTodoLoader} from "./components/UpdateTodos"
 
 const router = createBrowserRouter([
   {
@@ -35,7 +37,7 @@ const router = createBrowserRouter([
         element: <Signup />
       },
       {
-        path:   '/auth',
+        path:   '/user',
         element: <Protected />,
         children: [
           {
@@ -43,15 +45,17 @@ const router = createBrowserRouter([
             element: <Welcome />
           },
           {
-            path: 'list-todos',
+            path: ':username/list-todos',
+            loader: listLoader,
             element: <ListTodos />
           },
           {
-            path: 'add-todos',
+            path: ':username/add-todos',
             element: <AddTodos />
           },
           {
-            path: 'update-todos',
+            path: ':username/todo/:todoId',
+            loader: updateTodoLoader,
             element: <UpdateTodos />
           },
         ]

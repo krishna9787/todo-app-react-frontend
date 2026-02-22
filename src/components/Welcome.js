@@ -7,7 +7,7 @@ export default function Welcome() {
     return (
         <div className={styles.welcomeMainContainer}>
             <h3>Welcome&nbsp;{username}</h3> 
-            <h3>Find list of users&nbsp;<Link className={styles.buttonClass} to="/">here</Link></h3>
+            <h3>Find list of users&nbsp;<Link className={styles.buttonClass} to={`/user/${username}/list-todos`}>here</Link></h3>
         </div>
     )
 }

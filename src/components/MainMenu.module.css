@@ -47,3 +47,21 @@
 .paddingRightClass {
     padding-right: 20px;
 }
+
+.buttonClass{
+    font-size: 1.5rem;
+    border-radius: 10px;
+    /* width: 30%; */
+    padding: 5px;
+    background-color: #8F007F;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    text-align: center;
+}
+
+.buttonClass:hover {
+    background-color: #90E0EF;
+    color: #000;
+    font-weight: 600;
+}

@@ -1,0 +1,27 @@
+.buttonClass{
+    font-size: 1.5rem;
+    border-radius: 10px;
+    /* width: 30%; */
+    padding: 5px;
+    background-color: #8F007F;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    text-align: center;
+    margin-right: 2rem;
+}
+
+.buttonClass:hover {
+    background-color: #90E0EF;
+    color: #000;
+    font-weight: 600;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+
+tr:hover {background-color: #ddd;}
+
+td {
+    text-align:center;
+    padding: 8px;
+}
